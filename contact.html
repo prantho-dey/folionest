@@ -214,7 +214,7 @@
                             </div>
                             <div class="">
                                 <label for="subject" class="block text-white font-normal text-sm sm:text-base mb-2 sm:mb-3">Subject</label>
-                                <select class="select-active">
+                                <select class="select-active" id="subject" name="subject">
                                     <option value="1">Select your subject</option>
                                     <option value="2">Frontend Development</option>
                                     <option value="2">Webflow Development</option>
@@ -224,7 +224,7 @@
                             </div>
                             <div class="">
                                 <label for="project-name" class="block text-white font-normal text-sm sm:text-base mb-2 sm:mb-3">Budget</label>
-                                <select class="select-active"> 
+                                <select class="select-active" id="project-name" name="budget"> 
                                     <option value="1">Select your budget</option>
                                     <option value="2">399+</option>
                                     <option value="2">499+</option>
@@ -237,13 +237,15 @@
                                     Write Message
                                 </label>
                                 <textarea
-                                    aria-describedby="message-error"
-                                    class="h-34.25 w-full p-3 rounded-[13px] border border-[#002561] bg-[#001B47] text-white placeholder:text-white38 outline-none duration-300 focus:border-primary"
-                                    name="message"
-                                    placeholder="Write your message here..."
                                     id="message"
-                                    autocomplete="off"
+                                    name="message"
+                                    aria-describedby="message-error"
+                                    class="h-34.25 w-full p-3 rounded-[13px] border border-[#002561] bg-[#001B47] text-white placeholder:text-white/38 outline-none duration-300 focus:border-primary"
+                                    placeholder="Write your message here..."
                                 ></textarea>
+                                <p id="message-error" class="sr-only">
+                                    Message field error
+                                </p>
                             </div>
                             <div class="sm:col-span-2 md:col-span-1 lg:col-span-2">
                                 <button id="formBtn" type="submit" class="inline-flex items-center justify-center px-[22px] py-2.5 text-white font-bold text-base leading-normal rounded-[13px] relative z-1 overflow-hidden text-center w-auto cursor-pointer button-primary">
