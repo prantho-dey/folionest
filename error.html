@@ -1,0 +1,449 @@
+<!-- Header Link -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="We've partnered with numerous clients, delivering exceptional brand identities, engaging stories, and seamless digital experiences. Focus on innovation while we craft your standout, world-class presence.">
+    <title>Folionest | 404</title>
+    <link rel="icon" href="./assets/img/fav-icon.svg" type="image/gif" sizes="18x18">
+    <link rel="stylesheet" type="text/css" href="./assets/css/plugins.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body class="">
+
+
+<!-- Loading Screen - OUTSIDE smooth-wrapper -->
+<div class="loading-screen">
+    <div class="loading-percentage">0%</div>
+</div>
+
+  <!-- Full Page WebGL Smoke Canvas -->
+  <canvas class="smoke-canvas"></canvas>
+  
+  <!-- Custom Cursor -->
+  <div class="cursor-outer"></div>
+  <div class="cursor-inner"></div>
+  
+  <!-- Scroll Down Indicator (shows when mouse stops in banner) -->
+  <div class="scroll-indicator">
+    <span class="char">S</span>
+    <span class="char">c</span>
+    <span class="char">r</span>
+    <span class="char">o</span>
+    <span class="char">l</span>
+    <span class="char">l</span>
+    <span class="char">&nbsp;</span>
+    <span class="char">D</span>
+    <span class="char">o</span>
+    <span class="char">w</span>
+    <span class="char">n</span>
+  </div>
+  
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+<!-- Header -->
+<div class="header-area sticky top-0 z-99999 nav-header !opacity-100 overflow-hidden">
+    <div class="container">
+        <div class="flex items-center justify-between gap-10 py-4 sm:py-5">
+            <a href="index.html">
+                <img src="./assets/img/logo.svg" alt="logo">
+            </a>
+            <button class="menu-toggle button-badge relative rounded-2xl p-px flex items-center justify-center overflow-hidden">
+                <div class="py-2 sm:py-3 px-4 rounded-2xl relative z-1 menu-toggle-inner font-semibold">
+                    Menu
+                </div>
+            </button>
+        </div>
+    </div>
+    <!-- <div class="gradient-border w-full h-px"></div> -->
+</div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu fixed top-0 right-0 bg-[#00122E]/50 backdrop-blur-sm w-screen h-screen z-9999999  p-2 overflow-hidden">
+    <div class="flex items-center justify-center fixed top-6 right-6 z-10 w-8.5 h-8.5">
+        <button class="menu-close w-8.5 h-8.5 text-white flex items-center justify-center z-20 group transform hover:rotate-90 duration-300">
+            <svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.30348 32.4874C1.77659 33.0143 0.922327 33.0143 0.395433 32.4874C-0.131461 31.9605 -0.131462 31.1062 0.395433 30.5793L13.1191 17.8556C13.9002 17.0746 13.9002 15.8082 13.1191 15.0272L0.395431 2.30348C-0.131463 1.77659 -0.131461 0.922327 0.395433 0.395433C0.922327 -0.131461 1.77659 -0.131461 2.30349 0.395433L15.0272 13.1191C15.8082 13.9002 17.0746 13.9002 17.8556 13.1191L30.5793 0.395431C31.1062 -0.131463 31.9605 -0.131461 32.4874 0.395433C33.0143 0.922327 33.0143 1.77659 32.4874 2.30349L19.7637 15.0272C18.9826 15.8082 18.9826 17.0746 19.7637 17.8556L32.4874 30.5793C33.0143 31.1062 33.0143 31.9605 32.4874 32.4874C31.9605 33.0143 31.1062 33.0143 30.5793 32.4874L17.8556 19.7637C17.0746 18.9826 15.8082 18.9826 15.0272 19.7637L2.30348 32.4874Z" fill="currentColor"/>
+</svg>
+
+
+            <div class="w-4 h-4 rounded-full bg-[#0b3391] absolute transform scale-0 duration-300 group-hover:scale-100"></div>
+        </button>
+    </div>
+    <div class="overflow-hidden">
+        <div class="max-w-125 ml-auto h-[calc(100vh-16px)] overflow-auto flex flex-col gap-3 mobile-menu-wrap">
+            <div class="bg-[#001B47] p-4 flex-1 rounded-xl flex flex-col justify-between gap-6 relative z-1 bg-cover bg-top bg-no-repeat" style="background-image: url('./assets/img/menu-overlay.png');">
+                <ul class="flex flex-col gap-6 pt-8.5">
+                    <li><a class="text-2xl sm:text-3xl leading-none font-medium mobile-menu-item duration-300 relative text-white/80 inline-block" href="works.html">Works</a></li>
+                    <li><a class="text-2xl sm:text-3xl leading-none font-medium mobile-menu-item duration-300 relative text-white/80 inline-block" href="work-details.html">Work Details</a></li>
+                    <li><a class="text-2xl sm:text-3xl leading-none font-medium mobile-menu-item duration-300 relative text-white/80 inline-block" href="blog.html">Blog</a></li>
+                    <li><a class="text-2xl sm:text-3xl leading-none font-medium mobile-menu-item duration-300 relative text-white/80 inline-block" href="blog-details.html">Blog Details</a></li>
+                    <li><a class="text-2xl sm:text-3xl leading-none font-medium mobile-menu-item duration-300 relative text-white/80 inline-block" href="services.html">Services</a></li>
+                    <li><a class="text-2xl sm:text-3xl leading-none font-medium mobile-menu-item duration-300 relative text-white/80 inline-block" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="grid grid-cols-2 gap-4">
+                    <a class="mobile-home-1" href="index.html"></a>
+                    <a class="mobile-home-2 relative overflow-hidden rounded-xl" href="javascript:void(0)">
+                        <div class="absolute w-full h-full top-0 left-0 z-10 bg-secondary/10 backdrop-blur-lg flex items-center justify-center">
+                            <span class="text-white text-base leading-none font-semibold">Comming Soon</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="bg-[#001B47] p-4 rounded-xl grid grid-cols-2 gap-2">
+                <ul class="flex flex-col gap-1">
+                    <li><a class="inline-block text-base leading-none duration-300 text-white/60 hover:text-white" href="javascript:void(0)">Twitter</a></li>
+                    <li><a class="inline-block text-base leading-none duration-300 text-white/60 hover:text-white" href="javascript:void(0)">Facebook</a></li>
+                    <li><a class="inline-block text-base leading-none duration-300 text-white/60 hover:text-white" href="javascript:void(0)">Linkedin</a></li>
+                    <li><a class="inline-block text-base leading-none duration-300 text-white/60 hover:text-white" href="javascript:void(0)">Instagram</a></li>
+                </ul>
+                <ul class="flex flex-col gap-1">
+                    <li><a class="inline-block text-base leading-none duration-300 text-white/60 hover:text-white" href="error.html">Error</a></li>
+                    <li><a class="inline-block text-base leading-none duration-300 text-white/60 hover:text-white" href="password-protected.html">Password Protected</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="smooth-wrapper">
+    <div id="smooth-content">
+
+        <!-- Eroor Area Start -->
+        <section class="section-padding-lg section-border min-h-screen flex items-center">
+            <div class="container">
+                <div class="flex flex-col justify-center items-center">
+                    <img class="w-[70%] md:w-auto" src="./assets/img/404.svg" alt="error">
+                    <h1 class="mt-6 md:mt-12 text-3xl md:text-4xl lg:text-[40px] xl:text-[51px] tracking-normal lg:-tracking-[0.0125em] xl:-tracking-tight text-white font-bold">Page Not Found</h1>
+                    <a class="mt-6 md:mt-9 button-primary" href="index.html">Back to Homepage</a>
+                </div>
+            </div>
+        </section>
+        <!-- Error Area End -->
+        <!-- Footer -->
+        
+
+
+
+
+<footer class="pt-14 sm:pt-20 lg:pt-25 relative z-1 grid-reveal-dynamic" data-animation="wave" data-cols="15" data-rows="6">
+    <img src="./assets/img/footer/footer-shape.png" alt="footer-shape" class="absolute bottom-0 left-0 w-full h-full -z-1">
+    
+    <div class="container">
+        <div class="flex items-start justify-between gap-10 flex-col md:flex-row">
+            <div class="md:max-w-60 lg:max-w-[320px] w-full flex flex-col sm:flex-row md:flex-col sm:items-end md:items-start sm:justify-between gap-6 sm:gap-8">
+                <div class="max-w-3xs md:max-w-none flex flex-col items-start">
+                    <h5>Book a call, and I'll take care of the rest</h5>
+                    <a href="javascript:void(0)" class="button-primary mt-6 sm:mt-8">
+                        Book a call
+                        <div class="arrow-wrap">
+                            <span class="arrow-1"><svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.484336 0.831479C0.484336 1.28879 0.858502 1.66296 1.31582 1.66296H7.62674L0.243208 9.04649C-0.0810692 9.37077 -0.0810692 9.8946 0.243208 10.2189C0.567484 10.5432 1.09132 10.5432 1.41559 10.2189L8.79912 2.83534V9.14627C8.79912 9.60358 9.17329 9.97775 9.6306 9.97775C10.0879 9.97775 10.4621 9.60358 10.4621 9.14627V0.831479C10.4621 0.374166 10.0879 0 9.6306 0H1.31582C0.858502 0 0.484336 0.374166 0.484336 0.831479Z" fill="currentColor"/>
+</svg>
+</span>
+                            <span class="arrow-2"><svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.484336 0.831479C0.484336 1.28879 0.858502 1.66296 1.31582 1.66296H7.62674L0.243208 9.04649C-0.0810692 9.37077 -0.0810692 9.8946 0.243208 10.2189C0.567484 10.5432 1.09132 10.5432 1.41559 10.2189L8.79912 2.83534V9.14627C8.79912 9.60358 9.17329 9.97775 9.6306 9.97775C10.0879 9.97775 10.4621 9.60358 10.4621 9.14627V0.831479C10.4621 0.374166 10.0879 0 9.6306 0H1.31582C0.858502 0 0.484336 0.374166 0.484336 0.831479Z" fill="currentColor"/>
+</svg>
+</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="flex gap-2.5">
+                    <a href="javascript:void(0)" class="w-10 sm:w-12.5 h-10 sm:h-12.5 rounded-xl bg-[#001B47] flex items-center justify-center relative footer-social">
+                        <svg class="w-6 sm:w-8.5 h-6 sm:h-8.5"><use href="#twitter"></use></svg>
+                    </a>
+                    <a href="javascript:void(0)" class="w-10 sm:w-12.5 h-10 sm:h-12.5 rounded-xl bg-[#001B47] flex items-center justify-center relative footer-social">
+                        <svg class="w-6 sm:w-8.5 h-6 sm:h-8.5"><use href="#facebook"></use></svg>
+                    </a>
+                    <a href="javascript:void(0)" class="w-10 sm:w-12.5 h-10 sm:h-12.5 rounded-xl bg-[#001B47] flex items-center justify-center relative footer-social">
+                        <svg class="w-6 sm:w-8.5 h-6 sm:h-8.5"><use href="#linkedin"></use></svg>
+                    </a>
+                    <a href="javascript:void(0)" class="w-10 sm:w-12.5 h-10 sm:h-12.5 rounded-xl bg-[#001B47] flex items-center justify-center relative footer-social">
+                        <svg class="w-6 sm:w-8.5 h-6 sm:h-8.5"><use href="#insta"></use></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="md:max-w-125 lg:max-w-198.5 w-full lg:w-1/2 flex sm:items-start justify-between gap-6 sm:gap-10 flex-col sm:flex-row">
+                <div class="">
+                    <button class="footer-list-title flex items-center text-xl md:text-xl lg:text-2xl xl:text-[25px] leading-normal font-bold text-white gap-3 justify-between w-full">
+                        Main
+                        <svg class="w-6 h-6 sm:hidden"><use href="#downArrow"></use></svg>
+                    </button>
+                    <div class="footer-list">
+                        <ul class="mt-6 flex flex-col items-start gap-4 text-lg leading-normal tracking-[0.3px]">
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Home One</a></li>
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Contact</a></li>
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="">
+                    <button class="footer-list-title flex items-center text-xl md:text-xl lg:text-2xl xl:text-[25px] leading-normal font-bold text-white gap-3 justify-between w-full">
+                        Links
+                        <svg class="w-6 h-6 sm:hidden"><use href="#downArrow"></use></svg>
+                    </button>
+                    <div class="footer-list">
+                        <ul class="mt-6 flex flex-col items-start gap-4 text-lg leading-normal tracking-[0.3px]">
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Blog</a></li>
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Blog Details</a></li>
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Work</a></li>
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Work Details</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="">
+                    <button class="footer-list-title flex items-center text-xl md:text-xl lg:text-2xl xl:text-[25px] leading-normal font-bold text-white gap-3 justify-between w-full">
+                        Utility
+                        <svg class="w-6 h-6 sm:hidden"><use href="#downArrow"></use></svg>
+                    </button>
+                    <div class="footer-list">
+                        <ul class="mt-6 flex flex-col items-start gap-4 text-lg leading-normal tracking-[0.3px]">
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Error</a></li>
+                            <li><a class="inline-block text-white/60 duration-300 hover:text-white" href="javascript:void(0)">Password Protected</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12.5 flex items-center justify-between gap-2 flex-col sm:flex-row">
+            <p class="sm:text-lg text-white/60">©2026 Folionest. All rights reserved.</p>
+            <p class="sm:text-lg text-white/60">Built by <a href="https://electronthemes.com/" target="_blank" class="text-white border-b border-white duration-300 hover:text-primary hover:border-primary">ElectronThemes</a></p>
+        </div>
+    </div>
+    <div class="overflow-hidden pb-5 pt-8 sm:py-8 md:py-12.5">
+        <div class="flex items-center gap-8 sm:gap-16 lg:gap-28 flex-nowrap footer-logos">
+            <img class="w-1/2 xl:w-auto xl:flex-1" src="./assets/img/footer/footer-logo.png" alt="footer-logo">
+            <img class="w-1/2 xl:w-auto xl:flex-1" src="./assets/img/footer/footer-logo.png" alt="footer-logo">
+            <img class="w-1/2 xl:w-auto xl:flex-1" src="./assets/img/footer/footer-logo.png" alt="footer-logo">
+            <img class="w-1/2 xl:w-auto xl:flex-1" src="./assets/img/footer/footer-logo.png" alt="footer-logo">
+            <img class="w-1/2 xl:w-auto xl:flex-1" src="./assets/img/footer/footer-logo.png" alt="footer-logo">
+        </div>
+    </div>
+
+
+    <div class="mask mask-1"></div>
+
+    <div class="mask mask-2"></div>
+
+    <div class="mask mask-3"></div>
+
+    <div class="mask mask-4"></div>
+
+    <div class="mask mask-5"></div>
+
+    <div class="mask mask-6"></div>
+
+    <div class="mask mask-7"></div>
+
+    <div class="mask mask-8"></div>
+
+    <div class="mask mask-9"></div>
+
+    <div class="mask mask-10"></div>
+
+    <div class="mask mask-11"></div>
+
+    <div class="mask mask-12"></div>
+
+    <div class="mask mask-13"></div>
+
+    <div class="mask mask-14"></div>
+
+    <div class="mask mask-15"></div>
+
+    <div class="mask mask-16"></div>
+
+    <div class="mask mask-17"></div>
+
+    <div class="mask mask-18"></div>
+
+    <div class="mask mask-19"></div>
+
+    <div class="mask mask-20"></div>
+
+    <div class="mask mask-21"></div>
+
+    <div class="mask mask-22"></div>
+
+    <div class="mask mask-23"></div>
+
+    <div class="mask mask-24"></div>
+
+    <div class="mask mask-25"></div>
+
+    <div class="mask mask-26"></div>
+
+    <div class="mask mask-27"></div>
+
+    <div class="mask mask-28"></div>
+
+    <div class="mask mask-29"></div>
+
+    <div class="mask mask-30"></div>
+
+    <div class="mask mask-31"></div>
+
+    <div class="mask mask-32"></div>
+
+    <div class="mask mask-33"></div>
+
+    <div class="mask mask-34"></div>
+
+    <div class="mask mask-35"></div>
+
+    <div class="mask mask-36"></div>
+
+    <div class="mask mask-37"></div>
+
+    <div class="mask mask-38"></div>
+
+    <div class="mask mask-39"></div>
+
+    <div class="mask mask-40"></div>
+
+    <div class="mask mask-41"></div>
+
+    <div class="mask mask-42"></div>
+
+    <div class="mask mask-43"></div>
+
+    <div class="mask mask-44"></div>
+
+    <div class="mask mask-45"></div>
+
+    <div class="mask mask-46"></div>
+
+    <div class="mask mask-47"></div>
+
+    <div class="mask mask-48"></div>
+
+    <div class="mask mask-49"></div>
+
+    <div class="mask mask-50"></div>
+
+    <div class="mask mask-51"></div>
+
+    <div class="mask mask-52"></div>
+
+    <div class="mask mask-53"></div>
+
+    <div class="mask mask-54"></div>
+
+    <div class="mask mask-55"></div>
+
+    <div class="mask mask-56"></div>
+
+    <div class="mask mask-57"></div>
+
+    <div class="mask mask-58"></div>
+
+    <div class="mask mask-59"></div>
+
+    <div class="mask mask-60"></div>
+
+    <div class="mask mask-61"></div>
+
+    <div class="mask mask-62"></div>
+
+    <div class="mask mask-63"></div>
+
+    <div class="mask mask-64"></div>
+
+    <div class="mask mask-65"></div>
+
+    <div class="mask mask-66"></div>
+
+    <div class="mask mask-67"></div>
+
+    <div class="mask mask-68"></div>
+
+    <div class="mask mask-69"></div>
+
+    <div class="mask mask-70"></div>
+
+    <div class="mask mask-71"></div>
+
+    <div class="mask mask-72"></div>
+
+    <div class="mask mask-73"></div>
+
+    <div class="mask mask-74"></div>
+
+    <div class="mask mask-75"></div>
+
+    <div class="mask mask-76"></div>
+
+    <div class="mask mask-77"></div>
+
+    <div class="mask mask-78"></div>
+
+    <div class="mask mask-79"></div>
+
+    <div class="mask mask-80"></div>
+
+    <div class="mask mask-81"></div>
+
+    <div class="mask mask-82"></div>
+
+    <div class="mask mask-83"></div>
+
+    <div class="mask mask-84"></div>
+
+    <div class="mask mask-85"></div>
+
+    <div class="mask mask-86"></div>
+
+    <div class="mask mask-87"></div>
+
+    <div class="mask mask-88"></div>
+
+    <div class="mask mask-89"></div>
+
+    <div class="mask mask-90"></div>
+
+</footer>
+
+    
+   
+    </div>
+</div>
+<!-- Footer script-->
+
+    
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="twitter" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M23.3815 7H26.7537L19.3496 15.4871L28 27H21.2116L15.8967 20.0037L9.81206 27H6.43985L14.2839 17.9225L6 7H12.957L17.7587 13.3911L23.3815 7ZM22.2013 25.0074H24.0706L11.9747 8.91882H9.96601L22.2013 25.0074Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="facebook" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M29.652 17.076C29.652 23.3524 25.0471 28.5558 19.0357 29.5V20.7356H21.9586L22.5151 17.1095H19.0357V14.7568C19.0357 13.7643 19.522 12.7981 21.0793 12.7981H22.6608V9.71065C22.6608 9.71065 21.225 9.46542 19.8532 9.46542C16.9879 9.46542 15.1162 11.2019 15.1162 14.3449V17.1085H11.9314V20.7345H15.1162V29.499C9.10595 28.5537 4.5 23.3514 4.5 17.076C4.5 10.1309 10.1309 4.5 17.076 4.5C24.0211 4.5 29.652 10.1298 29.652 17.076Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9.28124 11.9277C10.6722 11.9277 11.7998 10.8001 11.7998 9.40917C11.7998 8.01822 10.6722 6.89062 9.28124 6.89062C7.89029 6.89062 6.7627 8.01822 6.7627 9.40917C6.7627 10.8001 7.89029 11.9277 9.28124 11.9277Z" fill="currentColor"/>
+        <path d="M14.1063 13.789H18.2804V15.7012C18.2804 15.7012 19.4131 13.4358 22.4949 13.4358C25.2441 13.4358 27.5215 14.7901 27.5215 18.9181V27.623H23.196V19.9729C23.196 17.5378 21.8959 17.27 20.9053 17.27C18.8493 17.27 18.4973 19.0433 18.4973 20.2906V27.623H14.1063V13.789Z" fill="currentColor"/>
+        <path d="M7.08582 13.7891H11.4768V27.623H7.08582V13.7891Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="insta" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17 4.63672C13.6424 4.63672 13.221 4.6514 11.9022 4.71142C10.5861 4.77169 9.68768 4.98007 8.90158 5.28581C8.08844 5.6016 7.39867 6.02402 6.71148 6.71149C6.02378 7.3987 5.60136 8.08849 5.28456 8.9014C4.97805 9.68778 4.76942 10.5865 4.71018 11.9022C4.6512 13.2209 4.63574 13.6426 4.63574 17.0004C4.63574 20.3581 4.65068 20.7782 4.71044 22.097C4.77097 23.4132 4.97934 24.3116 5.28481 25.0978C5.60085 25.9109 6.02326 26.6007 6.71071 27.2879C7.39764 27.9757 8.08741 28.3991 8.90004 28.7149C9.68665 29.0206 10.5853 29.229 11.9012 29.2893C13.22 29.3493 13.6411 29.364 16.9985 29.364C20.3564 29.364 20.7765 29.3493 22.0952 29.2893C23.4114 29.229 24.3108 29.0206 25.0975 28.7149C25.9103 28.3991 26.5991 27.9757 27.286 27.2879C27.9737 26.6007 28.3961 25.9109 28.7129 25.098C29.0169 24.3116 29.2255 23.413 29.2873 22.0973C29.3466 20.7785 29.362 20.3581 29.362 17.0004C29.362 13.6426 29.3466 13.2212 29.2873 11.9024C29.2255 10.5862 29.0169 9.68778 28.7129 8.90166C28.3961 8.08849 27.9737 7.3987 27.286 6.71149C26.5983 6.02376 25.9106 5.60134 25.0967 5.28581C24.3085 4.98007 23.4096 4.77169 22.0934 4.71142C20.7747 4.6514 20.3549 4.63672 16.9962 4.63672H17ZM15.8909 6.86475C16.2201 6.86423 16.5874 6.86475 17 6.86475C20.301 6.86475 20.6923 6.8766 21.9958 6.93584C23.2012 6.99096 23.8555 7.19239 24.2913 7.36161C24.8682 7.5857 25.2796 7.85358 25.712 8.28631C26.1447 8.71904 26.4126 9.13116 26.6372 9.70813C26.8064 10.1434 27.0081 10.7977 27.063 12.0031C27.1222 13.3065 27.1351 13.698 27.1351 16.9975C27.1351 20.2971 27.1222 20.6886 27.063 21.9919C27.0078 23.1974 26.8064 23.8516 26.6372 24.2869C26.4131 24.8639 26.1447 25.2747 25.712 25.7072C25.2793 26.1399 24.8685 26.4078 24.2913 26.6319C23.856 26.8019 23.2012 27.0028 21.9958 27.0579C20.6925 27.1172 20.301 27.13 17 27.13C13.6988 27.13 13.3075 27.1172 12.0042 27.0579C10.7988 27.0023 10.1446 26.8009 9.70854 26.6316C9.13159 26.4075 8.71948 26.1397 8.28677 25.7069C7.85405 25.2742 7.58618 24.8631 7.36158 24.2859C7.19236 23.8506 6.99069 23.1963 6.93582 21.9909C6.87658 20.6875 6.86473 20.296 6.86473 16.9944C6.86473 13.6928 6.87658 13.3034 6.93582 12C6.99094 10.7946 7.19236 10.1403 7.36158 9.70452C7.58567 9.12755 7.85405 8.71543 8.28677 8.2827C8.71948 7.84998 9.13159 7.5821 9.70854 7.35749C10.1443 7.18749 10.7988 6.98658 12.0042 6.9312C13.1448 6.87969 13.5867 6.86423 15.8909 6.86166V6.86475ZM23.5994 8.91763C22.7804 8.91763 22.1158 9.5814 22.1158 10.4007C22.1158 11.2198 22.7804 11.8844 23.5994 11.8844C24.4185 11.8844 25.083 11.2198 25.083 10.4007C25.083 9.58166 24.4185 8.91763 23.5994 8.91763ZM17 10.6511C13.4938 10.6511 10.651 13.494 10.651 17.0004C10.651 20.5067 13.4938 23.3483 17 23.3483C20.5063 23.3483 23.3481 20.5067 23.3481 17.0004C23.3481 13.494 20.5062 10.6511 17 10.6511ZM17 12.8791C19.2759 12.8791 21.1211 14.7242 21.1211 17.0004C21.1211 19.2763 19.2759 21.1216 17 21.1216C14.7239 21.1216 12.8789 19.2763 12.8789 17.0004C12.8789 14.7242 14.7239 12.8791 17 12.8791Z" fill="currentColor"/>
+    </symbol>
+    
+    <symbol id="downArrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 12L12 19M12 19L19 12M12 19V5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    
+
+</svg>
+    <script src="./assets/js/libs/jquery-3.3.1.min.js"></script>
+    <script src="./assets/js/libs/jquery.nice-select.min.js"></script>
+    <script src="./assets/js/libs/swiper.min.js"></script>
+    <script src="./assets/js/libs/gsap.min.js"></script>
+    <script src="./assets/js/libs/ScrollSmoother.min.js"></script>
+    <script src="./assets/js/libs/ScrollTrigger.min.js"></script>
+    <script src="./assets/js/libs/SplitText.min.js"></script>
+    <script src="./assets/js/libs/motionPathPlugin.min.js"></script>
+    <script src="./assets/js/libs/fslightbox.min.js"></script>
+    <script src="./assets/js/cursor.js"></script>
+    <script src="./assets/js/main.js"></script>
+    </body>
+</html>
